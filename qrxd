@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# qrxd -- Linux X11 sender launcher.
+# Usage: ./qrxd --qr-time 2000 testfile.txt
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$HERE/qrxd.py" "$@"
